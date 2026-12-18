@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sitemap de ProHealth Ambulance (phambulancepr.com)
+  Hoy el sitio tiene una sola página. Al publicar cada página de servicio,
+  se añade su <url> aquí ANTES de subirla, con su fecha en <lastmod>.
+  Páginas de servicio planificadas (ver propuesta-paginas-servicios.md):
+    https://phambulancepr.com/emergencias-medicas/
+    https://phambulancepr.com/traslados-medicos/
+    https://phambulancepr.com/transporte-psiquiatrico-ley-408/
+    https://phambulancepr.com/altas-hospitalarias/
+    https://phambulancepr.com/cobertura-de-eventos/
+    https://phambulancepr.com/evaluacion-de-signos-vitales/
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://phambulancepr.com/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
