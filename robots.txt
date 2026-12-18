@@ -1,0 +1,5 @@
+# robots.txt — ProHealth Ambulance
+User-agent: *
+Allow: /
+
+Sitemap: https://phambulancepr.com/sitemap.xml
